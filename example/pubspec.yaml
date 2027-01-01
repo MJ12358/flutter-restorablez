@@ -13,7 +13,8 @@ dependencies:
     sdk: flutter
   flutter_restorablez:
     path: ../.
-  material_ui: ^1.2.0
+    version: 2.0.1
+  material_ui: ^1.14.0
 
 dev_dependencies:
   dart_lintz: 2.2.0
